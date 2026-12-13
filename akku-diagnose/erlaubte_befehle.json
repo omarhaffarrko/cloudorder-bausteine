@@ -1,0 +1,8 @@
+[
+  { "typ": "exakt", "wert": "getprop ro.product.manufacturer" },
+  { "typ": "exakt", "wert": "getprop ro.product.model" },
+  { "typ": "exakt", "wert": "getprop ro.build.version.release" },
+  { "typ": "exakt", "wert": "dumpsys battery" },
+  { "typ": "exakt", "wert": "ls /sys/class/power_supply" },
+  { "typ": "regex", "wert": "cat /sys/class/power_supply/[A-Za-z][A-Za-z0-9_-]{0,40}/(charge_full|charge_full_design|cycle_count|energy_full|energy_full_design)" }
+]
